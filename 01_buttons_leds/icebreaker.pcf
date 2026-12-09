@@ -1,0 +1,12 @@
+set_io leds[0] 27
+set_io leds[1] 21
+set_io leds[2] 25
+set_io leds[3] 23
+set_io leds[4] 26
+set_io led_r   11
+set_io led_g   37
+
+set_io buttons[0] 19
+set_io buttons[1] 20
+set_io buttons[2] 18
+set_io ubutton 10
