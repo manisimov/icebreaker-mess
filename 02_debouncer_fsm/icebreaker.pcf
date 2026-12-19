@@ -1,0 +1,9 @@
+set_io clk 35
+set_io leds[0] 27 // L2
+set_io leds[1] 21 // L5
+set_io leds[2] 25 // L3
+set_io leds[3] 23 // L4
+set_io leds[4] 26 // L1
+
+set_io state_button 19 // middle button - button2
+set_io reset_button 10 // ubutton
