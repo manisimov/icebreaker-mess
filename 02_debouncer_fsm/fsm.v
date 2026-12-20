@@ -12,7 +12,7 @@ module fsm (clk, in_event, rst, in_pattern, out_pattern);
     begin
         if (rst) begin
             state <= 0;
-        end else if (in_event) begin
+        end else begin
             state <= next_state;
         end
     end
